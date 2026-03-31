@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814508317176",
+    "project_id": "tp-mobsyss",
+    "storage_bucket": "tp-mobsyss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814508317176:android:f8e4228d2d865fb7225e0d",
+        "android_client_info": {
+          "package_name": "com.example.tp_mobsys"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-IxbV1YuLyeae6uhydS6-11_dwo-BI6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
